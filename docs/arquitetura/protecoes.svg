@@ -1,0 +1,480 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <clipPath id="clip0">
+      <rect width="1920" height="1080"/>
+    </clipPath>
+    <clipPath id="clip1">
+      <path d="M20 0L390 0A20 20 0 0 1 410 20L410 500A20 20 0 0 1 390 520L20 520A20 20 0 0 1 0 500L0 20A20 20 0 0 1 20 0Z"/>
+    </clipPath>
+    <clipPath id="clip2">
+      <path d="M20 0L390 0A20 20 0 0 1 410 20L410 500A20 20 0 0 1 390 520L20 520A20 20 0 0 1 0 500L0 20A20 20 0 0 1 20 0Z"/>
+    </clipPath>
+    <clipPath id="clip3">
+      <path d="M20 0L390 0A20 20 0 0 1 410 20L410 500A20 20 0 0 1 390 520L20 520A20 20 0 0 1 0 500L0 20A20 20 0 0 1 20 0Z"/>
+    </clipPath>
+    <clipPath id="clip4">
+      <path d="M20 0L390 0A20 20 0 0 1 410 20L410 500A20 20 0 0 1 390 520L20 520A20 20 0 0 1 0 500L0 20A20 20 0 0 1 20 0Z"/>
+    </clipPath>
+    <clipPath id="clip5">
+      <path d="M20 0L553 0A20 20 0 0 1 573 20L573 150A20 20 0 0 1 553 170L20 170A20 20 0 0 1 0 150L0 20A20 20 0 0 1 20 0Z"/>
+    </clipPath>
+    <clipPath id="clip6">
+      <path d="M20 0L553 0A20 20 0 0 1 573 20L573 150A20 20 0 0 1 553 170L20 170A20 20 0 0 1 0 150L0 20A20 20 0 0 1 20 0Z"/>
+    </clipPath>
+    <clipPath id="clip7">
+      <path d="M20 0L553 0A20 20 0 0 1 573 20L573 150A20 20 0 0 1 553 170L20 170A20 20 0 0 1 0 150L0 20A20 20 0 0 1 20 0Z"/>
+    </clipPath>
+    <clipPath id="clip8">
+      <path d="M16 0L1744 0A16 16 0 0 1 1760 16L1760 42A16 16 0 0 1 1744 58L16 58A16 16 0 0 1 0 42L0 16A16 16 0 0 1 16 0Z"/>
+    </clipPath>
+  </defs>
+  <g>
+    <rect width="1920" height="1080" fill="#F7F8FA"/>
+    <g clip-path="url(#clip0)">
+      <path d="M0 1080L0 0L1920 0L1920 1080M48 0L48 1080M96 0L96 1080M144 0L144 1080M192 0L192 1080M240 0L240 1080M288 0L288 1080M336 0L336 1080M384 0L384 1080M432 0L432 1080M480 0L480 1080M528 0L528 1080M576 0L576 1080M624 0L624 1080M672 0L672 1080M720 0L720 1080M768 0L768 1080M816 0L816 1080M864 0L864 1080M912 0L912 1080M960 0L960 1080M1008 0L1008 1080M1056 0L1056 1080M1104 0L1104 1080M1152 0L1152 1080M1200 0L1200 1080M1248 0L1248 1080M1296 0L1296 1080M1344 0L1344 1080M1392 0L1392 1080M1440 0L1440 1080M1488 0L1488 1080M1536 0L1536 1080M1584 0L1584 1080M1632 0L1632 1080M1680 0L1680 1080M1728 0L1728 1080M1776 0L1776 1080M1824 0L1824 1080M1872 0L1872 1080M0 48L1920 48M0 96L1920 96M0 144L1920 144M0 192L1920 192M0 240L1920 240M0 288L1920 288M0 336L1920 336M0 384L1920 384M0 432L1920 432M0 480L1920 480M0 528L1920 528M0 576L1920 576M0 624L1920 624M0 672L1920 672M0 720L1920 720M0 768L1920 768M0 816L1920 816M0 864L1920 864M0 912L1920 912M0 960L1920 960M0 1008L1920 1008M0 1056L1920 1056" fill="none" stroke="#ECEFF4" stroke-width="1"/>
+      <g transform="translate(80, 48)">
+        <g>
+          <g>
+            <text font-family="JetBrains Mono" font-size="22" font-weight="700" fill="#3B3FD9" letter-spacing="2" xml:space="preserve"><tspan x="0" y="22.42">SUPER AGENT CREATE ZET</tspan></text>
+          </g>
+          <g transform="translate(0, 35)">
+            <text font-family="Inter" font-size="52" font-weight="700" fill="#0B1220" letter-spacing="-1" xml:space="preserve"><tspan x="0" y="50.42">Proteções do agente</tspan></text>
+          </g>
+          <g transform="translate(0, 104)">
+            <text font-family="Inter" font-size="28" fill="#475467" xml:space="preserve"><tspan x="0" y="27.19">Cada etapa tem sua barreira. As regras ficam em config/regras.yaml.</tspan></text>
+          </g>
+        </g>
+        <g transform="translate(1659, 106)">
+          <text font-family="JetBrains Mono" font-size="24" font-weight="700" fill="#475467" xml:space="preserve"><tspan x="0" y="24.64">02 / 04</tspan></text>
+        </g>
+      </g>
+      <g transform="translate(80, 216)">
+        <g>
+          <rect width="410" height="520" rx="20" ry="20" fill="#FFFFFF"/>
+          <path d="M20 0L390 0A20 20 0 0 1 410 20L410 500A20 20 0 0 1 390 520L20 520A20 20 0 0 1 0 500L0 20A20 20 0 0 1 20 0Z" fill="none" stroke="#D3D9E2" stroke-width="4" clip-path="url(#clip1)"/>
+          <g transform="translate(24, 24)">
+            <g transform="translate(0, 7)">
+              <rect width="52" height="52" rx="14" ry="14" fill="#E1F3EF"/>
+              <g transform="translate(12, 12)">
+                <g transform="translate(3.5, 3.5)">
+                  <path d="M8.17 16.33L14 10.5L8.17 4.67M14 10.5L0 10.5M14 0L18.67 0C19.96 0 21 1.04 21 2.33L21 18.67C21 19.96 19.96 21 18.67 21L14 21" fill="none" stroke="#0F766E" stroke-width="2.33" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+              </g>
+            </g>
+            <g transform="translate(66, 0)">
+              <g>
+                <text font-family="JetBrains Mono" font-size="19" font-weight="700" fill="#0F766E" letter-spacing="1" xml:space="preserve"><tspan x="0" y="19.34">1 · ENTRADA</tspan></text>
+              </g>
+              <g transform="translate(0, 27)">
+                <text font-family="Inter" font-size="32" font-weight="700" fill="#0B1220" xml:space="preserve"><tspan x="0" y="31.14">Entrada</tspan></text>
+              </g>
+            </g>
+          </g>
+          <g transform="translate(24, 106)">
+            <rect width="362" height="2" fill="#E1F3EF"/>
+          </g>
+          <g transform="translate(24, 124)">
+            <g>
+              <g transform="translate(0.5, 5)">
+                <g transform="translate(3.83, 5.75)">
+                  <path d="M15.34 0L4.8 10.54L0 5.75" fill="none" stroke="#0F766E" stroke-width="1.92" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+              </g>
+              <g transform="translate(34, 0)">
+                <text font-family="Inter" font-size="25" fill="#0B1220" xml:space="preserve"><tspan x="0" y="25.59">Bloqueia injeção óbvia</tspan></text>
+              </g>
+            </g>
+            <g transform="translate(0, 47)">
+              <g transform="translate(0.5, 5)">
+                <g transform="translate(3.83, 5.75)">
+                  <path d="M15.34 0L4.8 10.54L0 5.75" fill="none" stroke="#0F766E" stroke-width="1.92" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+              </g>
+              <g transform="translate(34, 0)">
+                <text font-family="Inter" font-size="25" fill="#0B1220" xml:space="preserve"><tspan x="0" y="25.59">Limita o tamanho da entrada</tspan></text>
+              </g>
+            </g>
+            <g transform="translate(0, 94)">
+              <g transform="translate(0.5, 5)">
+                <g transform="translate(3.83, 5.75)">
+                  <path d="M15.34 0L4.8 10.54L0 5.75" fill="none" stroke="#0F766E" stroke-width="1.92" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+              </g>
+              <g transform="translate(34, 0)">
+                <text font-family="Inter" font-size="25" fill="#0B1220" xml:space="preserve"><tspan x="0" y="25.59">Assuntos proibidos </tspan><tspan x="0" y="58.59">configuráveis</tspan></text>
+              </g>
+            </g>
+            <g transform="translate(0, 174)">
+              <g transform="translate(0.5, 5)">
+                <g transform="translate(3.83, 5.75)">
+                  <path d="M15.34 0L4.8 10.54L0 5.75" fill="none" stroke="#0F766E" stroke-width="1.92" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+              </g>
+              <g transform="translate(34, 0)">
+                <text font-family="Inter" font-size="25" fill="#0B1220" xml:space="preserve"><tspan x="0" y="25.59">Limite de pedidos por minuto</tspan></text>
+              </g>
+            </g>
+            <g transform="translate(0, 221)">
+              <g transform="translate(0.5, 5)">
+                <g transform="translate(3.83, 5.75)">
+                  <path d="M15.34 0L4.8 10.54L0 5.75" fill="none" stroke="#0F766E" stroke-width="1.92" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+              </g>
+              <g transform="translate(34, 0)">
+                <text font-family="Inter" font-size="25" fill="#0B1220" xml:space="preserve"><tspan x="0" y="25.59">Dado pessoal: avisar, </tspan><tspan x="0" y="58.59">mascarar ou bloquear</tspan></text>
+              </g>
+            </g>
+          </g>
+          <g transform="translate(24, 462)">
+            <rect width="176" height="34" rx="8" ry="8" fill="#E1F3EF"/>
+            <g transform="translate(10, 4)">
+              <text font-family="JetBrains Mono" font-size="20" font-weight="700" fill="#0F766E" xml:space="preserve"><tspan x="0" y="20.2">onde: entrada</tspan></text>
+            </g>
+          </g>
+        </g>
+        <g transform="translate(410, 0)">
+          <g transform="translate(4, 244)">
+            <g transform="translate(6.67, 6.67)">
+              <path d="M0 9.33L18.66 9.33L9.33 0M18.66 9.33L9.33 18.66" fill="none" stroke="#334155" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+          </g>
+        </g>
+        <g transform="translate(450, 0)">
+          <rect width="410" height="520" rx="20" ry="20" fill="#FFFFFF"/>
+          <path d="M20 0L390 0A20 20 0 0 1 410 20L410 500A20 20 0 0 1 390 520L20 520A20 20 0 0 1 0 500L0 20A20 20 0 0 1 20 0Z" fill="none" stroke="#D3D9E2" stroke-width="4" clip-path="url(#clip2)"/>
+          <g transform="translate(24, 24)">
+            <g transform="translate(0, 7)">
+              <rect width="52" height="52" rx="14" ry="14" fill="#E2F0F8"/>
+              <g transform="translate(12, 12)">
+                <g transform="translate(4.67, 2.33)">
+                  <path d="M2.33 23.34C1.04 23.34 0 22.29 0 21L0 2.34C0 1.05 1.04 0 2.33 0L11.66 0C12.41 0 13.12 0.3 13.65 0.83L17.84 5.01C18.37 5.54 18.66 6.26 18.66 7L18.66 21C18.66 21.62 18.42 22.22 17.98 22.65C17.54 23.09 16.95 23.34 16.33 23.34L2.33 23.34Z" fill="none" stroke="#0369A1" stroke-width="2.33" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+                <g transform="translate(16.33, 2.33)">
+                  <path d="M0 0L0 5.84C0 6.48 0.53 7 1.17 7L7 7" fill="none" stroke="#0369A1" stroke-width="2.33" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+                <g transform="translate(10.5, 14)">
+                  <path d="M0 2.92C0 4.53 1.31 5.83 2.92 5.83C4.53 5.83 5.83 4.53 5.83 2.92C5.83 1.31 4.53 0 2.92 0C1.31 0 0 1.31 0 2.92Z" fill="none" stroke="#0369A1" stroke-width="2.33" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+                <g transform="translate(15.52, 19.02)">
+                  <path d="M0 0L1.98 1.98" fill="none" stroke="#0369A1" stroke-width="2.33" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+              </g>
+            </g>
+            <g transform="translate(66, 0)">
+              <g>
+                <text font-family="JetBrains Mono" font-size="19" font-weight="700" fill="#0369A1" letter-spacing="1" xml:space="preserve"><tspan x="0" y="19.34">2 · CONTEXTO</tspan></text>
+              </g>
+              <g transform="translate(0, 27)">
+                <text font-family="Inter" font-size="32" font-weight="700" fill="#0B1220" xml:space="preserve"><tspan x="0" y="31.14">Contexto</tspan></text>
+              </g>
+            </g>
+          </g>
+          <g transform="translate(24, 106)">
+            <rect width="362" height="2" fill="#E2F0F8"/>
+          </g>
+          <g transform="translate(24, 124)">
+            <g>
+              <g transform="translate(0.5, 5)">
+                <g transform="translate(3.83, 5.75)">
+                  <path d="M15.34 0L4.8 10.54L0 5.75" fill="none" stroke="#0369A1" stroke-width="1.92" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+              </g>
+              <g transform="translate(34, 0)">
+                <text font-family="Inter" font-size="25" fill="#0B1220" xml:space="preserve"><tspan x="0" y="25.59">Documento e ferramenta </tspan><tspan x="0" y="58.59">entram como dados, </tspan><tspan x="0" y="91.59">delimitados</tspan></text>
+              </g>
+            </g>
+            <g transform="translate(0, 113)">
+              <g transform="translate(0.5, 5)">
+                <g transform="translate(3.83, 5.75)">
+                  <path d="M15.34 0L4.8 10.54L0 5.75" fill="none" stroke="#0369A1" stroke-width="1.92" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+              </g>
+              <g transform="translate(34, 0)">
+                <text font-family="Inter" font-size="25" fill="#0B1220" xml:space="preserve"><tspan x="0" y="25.59">Trecho com ordem embutida </tspan><tspan x="0" y="58.59">é marcado e registrado</tspan></text>
+              </g>
+            </g>
+            <g transform="translate(0, 193)">
+              <g transform="translate(0.5, 5)">
+                <g transform="translate(3.83, 5.75)">
+                  <path d="M15.34 0L4.8 10.54L0 5.75" fill="none" stroke="#0369A1" stroke-width="1.92" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+              </g>
+              <g transform="translate(34, 0)">
+                <text font-family="Inter" font-size="25" fill="#0B1220" xml:space="preserve"><tspan x="0" y="25.59">Memória isolada por usuário</tspan></text>
+              </g>
+            </g>
+          </g>
+          <g transform="translate(24, 462)">
+            <rect width="188" height="34" rx="8" ry="8" fill="#E2F0F8"/>
+            <g transform="translate(10, 4)">
+              <text font-family="JetBrains Mono" font-size="20" font-weight="700" fill="#0369A1" xml:space="preserve"><tspan x="0" y="20.2">onde: contexto</tspan></text>
+            </g>
+          </g>
+        </g>
+        <g transform="translate(860, 0)">
+          <g transform="translate(4, 244)">
+            <g transform="translate(6.67, 6.67)">
+              <path d="M0 9.33L18.66 9.33L9.33 0M18.66 9.33L9.33 18.66" fill="none" stroke="#334155" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+          </g>
+        </g>
+        <g transform="translate(900, 0)">
+          <rect width="410" height="520" rx="20" ry="20" fill="#FFFFFF"/>
+          <path d="M20 0L390 0A20 20 0 0 1 410 20L410 500A20 20 0 0 1 390 520L20 520A20 20 0 0 1 0 500L0 20A20 20 0 0 1 20 0Z" fill="none" stroke="#D3D9E2" stroke-width="4" clip-path="url(#clip3)"/>
+          <g transform="translate(24, 24)">
+            <g transform="translate(0, 7)">
+              <rect width="52" height="52" rx="14" ry="14" fill="#FDF0DC"/>
+              <g transform="translate(12, 12)">
+                <g transform="translate(2.33, 2.33)">
+                  <path d="M14.82 5.02C14.38 5.47 14.38 6.2 14.82 6.65L16.69 8.52C17.14 8.96 17.87 8.96 18.32 8.52L21.94 4.9C22.32 4.52 22.95 4.64 23.09 5.15C23.81 7.77 22.95 10.57 20.89 12.33C18.82 14.09 15.93 14.5 13.45 13.38L4.23 22.61C3.26 23.58 1.69 23.58 0.73 22.61C-0.24 21.65 -0.24 20.08 0.73 19.11L9.96 9.88C8.84 7.41 9.25 4.52 11.01 2.45C12.77 0.39 15.57 -0.47 18.19 0.25C18.7 0.39 18.82 1.02 18.44 1.4L14.82 5.02Z" fill="none" stroke="#B45309" stroke-width="2.33" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+              </g>
+            </g>
+            <g transform="translate(66, 0)">
+              <g>
+                <text font-family="JetBrains Mono" font-size="19" font-weight="700" fill="#B45309" letter-spacing="1" xml:space="preserve"><tspan x="0" y="19.34">3 · FERRAMENTA</tspan></text>
+              </g>
+              <g transform="translate(0, 27)">
+                <text font-family="Inter" font-size="32" font-weight="700" fill="#0B1220" xml:space="preserve"><tspan x="0" y="31.14">Ferramenta</tspan></text>
+              </g>
+            </g>
+          </g>
+          <g transform="translate(24, 106)">
+            <rect width="362" height="2" fill="#FDF0DC"/>
+          </g>
+          <g transform="translate(24, 124)">
+            <g>
+              <g transform="translate(0.5, 5)">
+                <g transform="translate(3.83, 5.75)">
+                  <path d="M15.34 0L4.8 10.54L0 5.75" fill="none" stroke="#B45309" stroke-width="1.92" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+              </g>
+              <g transform="translate(34, 0)">
+                <text font-family="Inter" font-size="25" fill="#0B1220" xml:space="preserve"><tspan x="0" y="25.59">Sem nível de risco </tspan><tspan x="0" y="58.59">declarado, não carrega</tspan></text>
+              </g>
+            </g>
+            <g transform="translate(0, 80)">
+              <g transform="translate(0.5, 5)">
+                <g transform="translate(3.83, 5.75)">
+                  <path d="M15.34 0L4.8 10.54L0 5.75" fill="none" stroke="#B45309" stroke-width="1.92" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+              </g>
+              <g transform="translate(34, 0)">
+                <text font-family="Inter" font-size="25" fill="#0B1220" xml:space="preserve"><tspan x="0" y="25.59">Lista permitida por perfil</tspan></text>
+              </g>
+            </g>
+            <g transform="translate(0, 127)">
+              <g transform="translate(0.5, 5)">
+                <g transform="translate(3.83, 5.75)">
+                  <path d="M15.34 0L4.8 10.54L0 5.75" fill="none" stroke="#B45309" stroke-width="1.92" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+              </g>
+              <g transform="translate(34, 0)">
+                <text font-family="Inter" font-size="25" fill="#0B1220" xml:space="preserve"><tspan x="0" y="25.59">Escrita e crítica: aprovação</tspan></text>
+              </g>
+            </g>
+            <g transform="translate(0, 174)">
+              <g transform="translate(0.5, 5)">
+                <g transform="translate(3.83, 5.75)">
+                  <path d="M15.34 0L4.8 10.54L0 5.75" fill="none" stroke="#B45309" stroke-width="1.92" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+              </g>
+              <g transform="translate(34, 0)">
+                <text font-family="Inter" font-size="25" fill="#0B1220" xml:space="preserve"><tspan x="0" y="25.59">Teto de escritas e passos</tspan></text>
+              </g>
+            </g>
+            <g transform="translate(0, 221)">
+              <g transform="translate(0.5, 5)">
+                <g transform="translate(3.83, 5.75)">
+                  <path d="M15.34 0L4.8 10.54L0 5.75" fill="none" stroke="#B45309" stroke-width="1.92" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+              </g>
+              <g transform="translate(34, 0)">
+                <text font-family="Inter" font-size="25" fill="#0B1220" xml:space="preserve"><tspan x="0" y="25.59">Só a pasta do projeto e </tspan><tspan x="0" y="58.59">domínios liberados</tspan></text>
+              </g>
+            </g>
+          </g>
+          <g transform="translate(24, 462)">
+            <rect width="212" height="34" rx="8" ry="8" fill="#FDF0DC"/>
+            <g transform="translate(10, 4)">
+              <text font-family="JetBrains Mono" font-size="20" font-weight="700" fill="#B45309" xml:space="preserve"><tspan x="0" y="20.2">onde: ferramenta</tspan></text>
+            </g>
+          </g>
+        </g>
+        <g transform="translate(1310, 0)">
+          <g transform="translate(4, 244)">
+            <g transform="translate(6.67, 6.67)">
+              <path d="M0 9.33L18.66 9.33L9.33 0M18.66 9.33L9.33 18.66" fill="none" stroke="#334155" stroke-width="2.67" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+          </g>
+        </g>
+        <g transform="translate(1350, 0)">
+          <rect width="410" height="520" rx="20" ry="20" fill="#FFFFFF"/>
+          <path d="M20 0L390 0A20 20 0 0 1 410 20L410 500A20 20 0 0 1 390 520L20 520A20 20 0 0 1 0 500L0 20A20 20 0 0 1 20 0Z" fill="none" stroke="#D3D9E2" stroke-width="4" clip-path="url(#clip4)"/>
+          <g transform="translate(24, 24)">
+            <g transform="translate(0, 7)">
+              <rect width="52" height="52" rx="14" ry="14" fill="#ECEDFE"/>
+              <g transform="translate(12, 12)">
+                <g transform="translate(3.5, 3.5)">
+                  <path d="M15.17 16.33L21 10.5L15.17 4.67M21 10.5L7 10.5M7 21L2.33 21C1.04 21 0 19.96 0 18.67L0 2.33C0 1.71 0.25 1.12 0.68 0.68C1.12 0.25 1.71 0 2.33 0L7 0" fill="none" stroke="#3B3FD9" stroke-width="2.33" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+              </g>
+            </g>
+            <g transform="translate(66, 0)">
+              <g>
+                <text font-family="JetBrains Mono" font-size="19" font-weight="700" fill="#3B3FD9" letter-spacing="1" xml:space="preserve"><tspan x="0" y="19.34">4 · SAÍDA</tspan></text>
+              </g>
+              <g transform="translate(0, 27)">
+                <text font-family="Inter" font-size="32" font-weight="700" fill="#0B1220" xml:space="preserve"><tspan x="0" y="31.14">Saída</tspan></text>
+              </g>
+            </g>
+          </g>
+          <g transform="translate(24, 106)">
+            <rect width="362" height="2" fill="#ECEDFE"/>
+          </g>
+          <g transform="translate(24, 124)">
+            <g>
+              <g transform="translate(0.5, 5)">
+                <g transform="translate(3.83, 5.75)">
+                  <path d="M15.34 0L4.8 10.54L0 5.75" fill="none" stroke="#3B3FD9" stroke-width="1.92" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+              </g>
+              <g transform="translate(34, 0)">
+                <text font-family="Inter" font-size="25" fill="#0B1220" xml:space="preserve"><tspan x="0" y="25.59">Bloqueia segredo e prompt </tspan><tspan x="0" y="58.59">detectados</tspan></text>
+              </g>
+            </g>
+            <g transform="translate(0, 80)">
+              <g transform="translate(0.5, 5)">
+                <g transform="translate(3.83, 5.75)">
+                  <path d="M15.34 0L4.8 10.54L0 5.75" fill="none" stroke="#3B3FD9" stroke-width="1.92" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+              </g>
+              <g transform="translate(34, 0)">
+                <text font-family="Inter" font-size="25" fill="#0B1220" xml:space="preserve"><tspan x="0" y="25.59">Mascara dado pessoal de </tspan><tspan x="0" y="58.59">terceiros</tspan></text>
+              </g>
+            </g>
+            <g transform="translate(0, 160)">
+              <g transform="translate(0.5, 5)">
+                <g transform="translate(3.83, 5.75)">
+                  <path d="M15.34 0L4.8 10.54L0 5.75" fill="none" stroke="#3B3FD9" stroke-width="1.92" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+              </g>
+              <g transform="translate(34, 0)">
+                <text font-family="Inter" font-size="25" fill="#0B1220" xml:space="preserve"><tspan x="0" y="25.59">Avisa quando falta a fonte</tspan></text>
+              </g>
+            </g>
+            <g transform="translate(0, 207)">
+              <g transform="translate(0.5, 5)">
+                <g transform="translate(3.83, 5.75)">
+                  <path d="M15.34 0L4.8 10.54L0 5.75" fill="none" stroke="#3B3FD9" stroke-width="1.92" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+              </g>
+              <g transform="translate(34, 0)">
+                <text font-family="Inter" font-size="25" fill="#0B1220" xml:space="preserve"><tspan x="0" y="25.59">Resposta padrão segura ao </tspan><tspan x="0" y="58.59">bloquear</tspan></text>
+              </g>
+            </g>
+          </g>
+          <g transform="translate(24, 462)">
+            <rect width="152" height="34" rx="8" ry="8" fill="#ECEDFE"/>
+            <g transform="translate(10, 4)">
+              <text font-family="JetBrains Mono" font-size="20" font-weight="700" fill="#3B3FD9" xml:space="preserve"><tspan x="0" y="20.2">onde: saida</tspan></text>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(80, 768)">
+        <g>
+          <rect width="573" height="170" rx="20" ry="20" fill="#FCE4EA"/>
+          <path d="M20 0L553 0A20 20 0 0 1 573 20L573 150A20 20 0 0 1 553 170L20 170A20 20 0 0 1 0 150L0 20A20 20 0 0 1 20 0Z" fill="none" stroke="#BE123C" stroke-width="4" clip-path="url(#clip5)"/>
+          <g transform="translate(24, 24)">
+            <rect width="56" height="56" rx="14" ry="14" fill="#FFFFFF"/>
+            <g transform="translate(13, 13)">
+              <g transform="translate(2.5, 2.5)">
+                <path d="M0.73 18.41C0.26 17.94 0 17.3 0 16.64L0 8.36C0 7.7 0.26 7.06 0.73 6.59L6.59 0.73C7.06 0.26 7.7 0 8.36 0L16.64 0C17.3 0 17.94 0.26 18.41 0.73L24.27 6.59C24.74 7.06 25 7.7 25 8.36L25 16.64C25 17.3 24.74 17.94 24.27 18.41L18.41 24.27C17.94 24.74 17.3 25 16.64 25L8.36 25C7.7 25 7.06 24.74 6.59 24.27L0.73 18.41Z" fill="none" stroke="#BE123C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M16.25 8.75L8.75 16.25M8.75 8.75L16.25 16.25" fill="none" stroke="#BE123C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </g>
+            </g>
+          </g>
+          <g transform="translate(98, 24)">
+            <g>
+              <text font-family="JetBrains Mono" font-size="19" font-weight="700" fill="#BE123C" letter-spacing="1" xml:space="preserve"><tspan x="0" y="19.34">CHAVE NA CONFIG</tspan></text>
+            </g>
+            <g transform="translate(0, 31)">
+              <text font-family="Inter" font-size="30" font-weight="700" fill="#0B1220" xml:space="preserve"><tspan x="0" y="28.91">Parada de emergência</tspan></text>
+            </g>
+            <g transform="translate(0, 73)">
+              <text font-family="Inter" font-size="23" fill="#475467" xml:space="preserve"><tspan x="0" y="23.37">Uma chave para toda escrita e crítica. </tspan><tspan x="0" y="53.37">Outra desliga o agente inteiro.</tspan></text>
+            </g>
+          </g>
+        </g>
+        <g transform="translate(593, 0)">
+          <rect width="573" height="170" rx="20" ry="20" fill="#EEF1F5"/>
+          <path d="M20 0L553 0A20 20 0 0 1 573 20L573 150A20 20 0 0 1 553 170L20 170A20 20 0 0 1 0 150L0 20A20 20 0 0 1 20 0Z" fill="none" stroke="#0B1220" stroke-width="4" clip-path="url(#clip6)"/>
+          <g transform="translate(24, 24)">
+            <rect width="56" height="56" rx="14" ry="14" fill="#FFFFFF"/>
+            <g transform="translate(13, 13)">
+              <g transform="translate(3.75, 13.75)">
+                <path d="M2.5 0L20 0C21.38 0 22.5 1.12 22.5 2.5L22.5 11.25C22.5 12.63 21.38 13.75 20 13.75L2.5 13.75C1.12 13.75 0 12.63 0 11.25L0 2.5C0 1.12 1.12 0 2.5 0Z" fill="none" stroke="#0B1220" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </g>
+              <g transform="translate(8.75, 2.5)">
+                <path d="M0 11.25L0 6.25C0 2.8 2.8 0 6.25 0C9.7 0 12.5 2.8 12.5 6.25L12.5 11.25" fill="none" stroke="#0B1220" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </g>
+            </g>
+          </g>
+          <g transform="translate(98, 24)">
+            <g>
+              <text font-family="JetBrains Mono" font-size="19" font-weight="700" fill="#0B1220" letter-spacing="1" xml:space="preserve"><tspan x="0" y="19.34">PADRÃO SEGURO</tspan></text>
+            </g>
+            <g transform="translate(0, 31)">
+              <text font-family="Inter" font-size="30" font-weight="700" fill="#0B1220" xml:space="preserve"><tspan x="0" y="28.91">Falha fechada</tspan></text>
+            </g>
+            <g transform="translate(0, 73)">
+              <text font-family="Inter" font-size="23" fill="#475467" xml:space="preserve"><tspan x="0" y="23.37">Deu erro, bloqueia. Uma proteção com </tspan><tspan x="0" y="53.37">defeito nunca deixa passar.</tspan></text>
+            </g>
+          </g>
+        </g>
+        <g transform="translate(1186, 0)">
+          <rect width="573" height="170" rx="20" ry="20" fill="#F1EAFE"/>
+          <path d="M20 0L553 0A20 20 0 0 1 573 20L573 150A20 20 0 0 1 553 170L20 170A20 20 0 0 1 0 150L0 20A20 20 0 0 1 20 0Z" fill="none" stroke="#6D28D9" stroke-width="4" clip-path="url(#clip7)"/>
+          <g transform="translate(24, 24)">
+            <rect width="56" height="56" rx="14" ry="14" fill="#FFFFFF"/>
+            <g transform="translate(13, 13)">
+              <g transform="translate(2.5, 2.5)">
+                <path d="M12.5 10C11.12 10 10 11.12 10 12.5C10 13.77 9.88 15.64 9.68 17.5M15 13.9C15 16.88 15 21.88 13.75 25M19.11 23.77C19.26 23.02 19.65 20.9 19.74 20M0 12.5C0 7.12 3.44 2.34 8.55 0.64C13.65 -1.06 19.27 0.7 22.5 5M0 17.5L0.01 17.5M24.75 17.5C25 15 24.91 10.81 24.75 10" fill="none" stroke="#6D28D9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </g>
+              <g transform="translate(6.25, 7.5)">
+                <path d="M0 16.88C0.63 15.01 1.25 11.26 1.25 7.51C1.25 6.66 1.39 5.81 1.68 5.01M4.56 20.01C4.83 19.18 5.13 18.36 5.28 17.51M5 1C7.32 -0.33 10.18 -0.33 12.5 1C14.82 2.34 16.25 4.83 16.25 7.51L16.25 10" fill="none" stroke="#6D28D9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </g>
+            </g>
+          </g>
+          <g transform="translate(98, 24)">
+            <g>
+              <text font-family="JetBrains Mono" font-size="19" font-weight="700" fill="#6D28D9" letter-spacing="1" xml:space="preserve"><tspan x="0" y="19.34">RASTRO</tspan></text>
+            </g>
+            <g transform="translate(0, 31)">
+              <text font-family="Inter" font-size="30" font-weight="700" fill="#0B1220" xml:space="preserve"><tspan x="0" y="28.91">Registro do id da regra</tspan></text>
+            </g>
+            <g transform="translate(0, 73)">
+              <text font-family="Inter" font-size="23" fill="#475467" xml:space="preserve"><tspan x="0" y="23.37">Todo bloqueio grava regra, etapa e ação, </tspan><tspan x="0" y="53.37">sem o texto sensível.</tspan></text>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(80, 968)">
+        <path d="M16 0L1744 0A16 16 0 0 1 1760 16L1760 42A16 16 0 0 1 1744 58L16 58A16 16 0 0 1 0 42L0 16A16 16 0 0 1 16 0Z" fill="none" stroke="#D3D9E2" stroke-width="4" stroke-dasharray="8 6" clip-path="url(#clip8)"/>
+        <g transform="translate(22, 16)">
+          <g transform="translate(2.17, 2.17)">
+            <path d="M0 10.83C0 16.81 4.85 21.66 10.83 21.66C16.81 21.66 21.66 16.81 21.66 10.83C21.66 4.85 16.81 0 10.83 0C4.85 0 0 4.85 0 10.83Z" fill="none" stroke="#475467" stroke-width="2.17" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+          <g transform="translate(13, 8.67)">
+            <path d="M0 8.66L0 4.33M0 0L0.01 0" fill="none" stroke="#475467" stroke-width="2.17" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+        </g>
+        <g transform="translate(62, 14)">
+          <text font-family="Inter" font-size="22" fill="#475467" xml:space="preserve"><tspan x="0" y="23">Regra inválida impede o agente de subir. O comando agente regras lista as ativas. Filtro de texto não pega tudo: a proteção principal é a permissão no código.</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

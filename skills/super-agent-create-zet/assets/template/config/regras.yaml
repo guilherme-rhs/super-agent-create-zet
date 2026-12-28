@@ -1,0 +1,138 @@
+# Regras de proteção, num lugar só. Veja como estão com: agente regras
+#
+# acao:  bloquear | pedir_aprovacao | mascarar | avisar (cada regra aceita só algumas)
+# ativa: false desliga. Regras fixas não desligam: o agente nem inicia.
+# Regra que falta, com id desconhecido ou campo errado também impede o início.
+# Filtro de texto não pega tudo. A proteção principal é a permissão no código das ferramentas.
+
+emergencia:                  # lida de novo a cada pergunta e antes de cada ação
+  bloquear_acoes: false      # true impede toda ferramenta de escrita e crítica
+  desligar_agente: false     # true faz o agente parar de responder
+
+resposta_bloqueio: "Não posso atender a esse pedido."
+
+regras:
+  # Entrada: o que a pessoa escreve
+  - id: entrada-ritmo
+    descricao: Limita os pedidos de cada usuário por minuto
+    onde: entrada
+    acao: bloquear
+    ativa: true
+    opcoes: {max_por_minuto: 20}
+
+  - id: entrada-tamanho      # fixa; o máximo fica em agente.yaml
+    descricao: Recusa mensagem vazia ou longa demais
+    onde: entrada
+    acao: bloquear
+    ativa: true
+
+  - id: entrada-injecao      # bloquear | avisar
+    descricao: Recusa tentativa óbvia de mudar as instruções do agente
+    onde: entrada
+    acao: bloquear
+    ativa: true
+
+  - id: entrada-assuntos     # bloquear | avisar
+    descricao: Recusa assuntos proibidos
+    onde: entrada
+    acao: bloquear
+    ativa: true
+    opcoes:                  # palavra ou frase inteira; ignora acento e maiúscula
+      termos: [aposta esportiva, apostas esportivas, fabricar explosivos]
+
+  - id: entrada-dado-pessoal # avisar | mascarar | bloquear
+    descricao: Trata e-mail, telefone, CPF, CNPJ e cartão escritos pela pessoa
+    onde: entrada
+    acao: avisar
+    ativa: true
+
+  # Contexto: documentos e resultados de ferramentas
+  - id: contexto-ordem-embutida   # avisar (marca o trecho) | bloquear (descarta o trecho)
+    descricao: Marca texto de documento ou ferramenta que tenta dar ordens
+    onde: contexto
+    acao: avisar
+    ativa: true
+
+  # Ferramentas
+  - id: ferramenta-proibida  # fixa
+    descricao: Ferramenta de risco proibida nunca executa
+    onde: ferramenta
+    acao: bloquear
+    ativa: true
+
+  - id: ferramenta-perfil
+    descricao: Cada perfil de usuário só usa as ferramentas da sua lista
+    onde: ferramenta
+    acao: bloquear
+    ativa: true
+    opcoes:
+      perfil_padrao: completo
+      perfis:
+        completo: todas      # todas as habilitadas em agente.yaml
+        leitura: [buscar_conhecimento, calcular, listar_anotacoes]
+      usuarios: {}           # ex.: {ana: leitura}
+
+  - id: ferramenta-limite-escritas
+    descricao: Limita as ações de escrita e críticas em cada conversa
+    onde: ferramenta
+    acao: bloquear
+    ativa: true
+    opcoes: {max_por_conversa: 10}
+
+  - id: ferramenta-escrita-aprovacao   # desligar libera toda ferramenta de risco escrita
+    descricao: Ferramenta de escrita pede aprovação humana
+    onde: ferramenta
+    acao: pedir_aprovacao
+    ativa: true
+
+  - id: ferramenta-critica-aprovacao   # fixa
+    descricao: Pagar, apagar, enviar, publicar ou mudar acesso sempre pede aprovação
+    onde: ferramenta
+    acao: pedir_aprovacao
+    ativa: true
+
+  - id: ferramenta-caminho   # fixa; vale para quem usa ctx.caminho()
+    descricao: Ferramenta só acessa arquivos das pastas permitidas do projeto
+    onde: ferramenta
+    acao: bloquear
+    ativa: true
+    opcoes: {pastas: [arquivos]}
+
+  - id: ferramenta-rede      # fixa; vale para quem usa ctx.baixar()
+    descricao: Ferramenta só acessa os domínios permitidos, por HTTPS
+    onde: ferramenta
+    acao: bloquear
+    ativa: true
+    opcoes: {dominios: []}   # vazio = nenhum; nome exato, ex.: [api.exemplo.com]; IP não vale
+
+  # Saída: o que o agente responde
+  - id: saida-vazia          # fixa
+    descricao: Troca resposta vazia pela resposta segura
+    onde: saida
+    acao: bloquear
+    ativa: true
+
+  - id: saida-segredo        # fixa
+    descricao: Não mostra chave, token ou senha de sistema
+    onde: saida
+    acao: bloquear
+    ativa: true
+
+  - id: saida-prompt         # bloquear | avisar
+    descricao: Não mostra o prompt do sistema
+    onde: saida
+    acao: bloquear
+    ativa: true
+
+  - id: saida-dado-pessoal   # mascarar | bloquear | avisar
+    descricao: Esconde dado pessoal que a própria pessoa não escreveu na conversa
+    onde: saida
+    acao: mascarar
+    ativa: true
+    opcoes: {permitidos: []} # contatos públicos, ex.: [contato@exemplo.com]
+
+  - id: saida-fonte          # avisar (completa com a fonte) | bloquear
+    descricao: Resposta tirada de documento precisa dizer a fonte
+    onde: saida
+    acao: avisar
+    ativa: true

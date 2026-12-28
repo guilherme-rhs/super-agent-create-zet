@@ -1,0 +1,54 @@
+nome: "{{NOME}}"
+descricao: "{{DESCRICAO}}"
+
+modelo:
+  provedor: falso        # falso (offline, sem custo) | anthropic | openai
+  nomes:
+    falso: falso-1
+    anthropic: claude-opus-5-6
+    openai: gpt-6.2-sol
+  max_tokens_saida: 4096
+  esforco: null          # null usa o padrão do modelo; ex.: low, medium, high
+  timeout_segundos: 60
+
+# Dólares por milhão de tokens. Confira antes de usar, os preços mudam:
+#   https://platform.claude.com/docs/en/about-claude/pricing
+#   https://developers.openai.com/api/docs/pricing
+# Modelo sem preço aqui não roda, porque o teto de custo ficaria cego.
+# Preços de contexto curto: alguns modelos cobram mais por contexto muito longo.
+precos_usd_por_milhao:
+  falso-1: {entrada: 0, saida: 0}
+  claude-opus-5-6: {entrada: 4.0, saida: 20.0, cache_leitura: 0.2, cache_escrita: 5.0}
+  claude-sonnet-5-6: {entrada: 2.0, saida: 10.0, cache_leitura: 0.1, cache_escrita: 2.5}
+  gpt-6.2-sol: {entrada: 2.0, saida: 10.0, cache_leitura: 0.1, cache_escrita: 2.5}
+  gpt-6.3-astra: {entrada: 8.0, saida: 40.0, cache_leitura: 0.4, cache_escrita: 10.0}
+
+limites:                 # valem para cada pergunta do usuário
+  max_passos: 8          # chamadas ao modelo
+  tempo_total_segundos: 120   # não conta a espera pela aprovação humana
+  custo_max_usd: 0.25
+  max_repeticoes: 2      # a chamada igual seguinte para o loop
+  max_caracteres_entrada: 8000
+
+prompt:
+  versao: v1             # prompts/system/v1.md. Rollback: volte a versão aqui
+  canary:                # parte dos usuários recebe outra versão
+    versao: null         # ex.: v2
+    porcentagem: 0       # 0 a 100; o mesmo usuário cai sempre no mesmo lado
+
+ferramentas:
+  habilitadas: [buscar_conhecimento, calcular, listar_anotacoes, criar_anotacao]
+  timeout_segundos: 15
+
+conhecimento:
+  tipo: local            # local | pgvector
+  pasta: knowledge
+  max_trechos: 3
+  cobertura_minima: 0.4  # parte das palavras da pergunta que o trecho precisa ter
+
+memoria:
+  max_mensagens: 20
+
+telemetria:
+  gravar_conteudo: true  # textos entram no rastro já mascarados; false grava só números
+  otlp: false            # true também envia para OTEL_EXPORTER_OTLP_ENDPOINT

@@ -1,0 +1,34 @@
+# Conversar:        docker compose run --rm agente
+# Rodar os evals:   docker compose run --rm agente avaliar
+# Ligar o pgvector: docker compose --profile pgvector up -d banco
+services:
+  agente:
+    build: .
+    stdin_open: true
+    tty: true
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - dados:/app/.dados
+      - ./config:/app/config:ro   # mudar regras.yaml vale sem refazer a imagem
+
+  banco:
+    image: pgvector/pgvector:pg17
+    profiles: [pgvector]
+    environment:
+      POSTGRES_DB: agente
+      POSTGRES_USER: agente
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-}   # defina no .env; vazia, o banco não sobe
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - banco:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U agente"]
+      interval: 5s
+      retries: 10
+
+volumes:
+  dados:
+  banco:
