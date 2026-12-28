@@ -118,4 +118,4 @@ agente avaliar --permitir-gasto                       # depois de cada mudança
 
 ## O que ainda não foi testado
 
-O template foi testado com o modelo falso, no Windows com Python 3.12. macOS, Linux e outras versões do Python ainda não foram testados. Chamadas reais à Anthropic e à OpenAI, o juiz por IA, o pgvector, a imagem Docker e o envio ao Langfuse ainda não foram executados de ponta a ponta. Teste antes de usar com clientes.
+O template foi testado com o modelo falso, no Windows, Ubuntu e macOS, com Python 3.11 e 3.14. Chamadas reais à Anthropic e à OpenAI, o juiz por IA, o pgvector, a imagem Docker e o envio ao Langfuse ainda não foram executados de ponta a ponta. Teste antes de usar com clientes.

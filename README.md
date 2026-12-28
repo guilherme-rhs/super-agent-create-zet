@@ -136,4 +136,6 @@ MIT © guilherme-rhs
 ## Testes
 **Testado no Windows com Python 3.12:** geração em pasta com espaço e acento, instalação no `.venv`, `pytest` com 268 testes passando e 19 pulados (18 dependem dos SDKs opcionais e passaram com eles instalados; 1 depende de atalho de arquivo, que o Windows usado não permitiu criar), 6 testes do gerador, evals 54 de 54 casos offline com 3 repetições (os 3 casos só com modelo real ficam de fora), bloqueio correto 15 de 15 e indevido 0 de 21, os 4 conjuntos de regras prontas carregados por `agente verificar`, piora proposital reprovada pelo baseline, envio por OTLP para um receptor local e `docker compose config`. Com os SDKs reais da Anthropic e da OpenAI, sem chamar a API: falta de chave e, em um servidor local simulado, chave recusada, modelo inexistente e erro em um caso só.
 
-**Ainda não testado:** modelos reais (Anthropic e OpenAI), juiz com modelo real, build do Docker, pgvector, Langfuse real, macOS, Linux, Python 3.11 e 3.14, GitHub Actions e deploy.
+**Teste automático (GitHub Actions):** o gerador e o projeto criado passaram no Windows, Ubuntu e macOS, com Python 3.11 e 3.14, usando o modelo falso.
+
+**Ainda não testado:** modelos reais (Anthropic e OpenAI), juiz com modelo real, build do Docker, pgvector, Langfuse real e deploy.

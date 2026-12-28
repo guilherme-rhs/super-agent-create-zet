@@ -150,4 +150,6 @@ MIT © guilherme-rhs
 ## Tests
 **Tested on Windows with Python 3.12:** generation in a folder with a space and an accent, installation into `.venv`, `pytest` with 268 tests passing and 19 skipped (18 need the optional SDKs and passed with them installed; 1 needs a file symlink, which the Windows machine used did not allow), 6 generator tests, evals 54 of 54 offline cases with 3 repetitions (the 3 real-model-only cases are skipped), correct blocking 15 of 15 and wrongful blocking 0 of 21, the 4 ready-made rule sets loaded by `agente verificar`, an intentional regression rejected by the baseline, OTLP export to a local receiver and `docker compose config`. With the real Anthropic and OpenAI SDKs, without calling the API: missing key and, against a simulated local server, rejected key, unknown model and an error in a single case.
 
-**Not tested yet:** real models (Anthropic and OpenAI), the judge with a real model, the Docker build, pgvector, real Langfuse, macOS, Linux, Python 3.11 and 3.14, GitHub Actions and deployment.
+**Automated test (GitHub Actions):** the generator and the generated project passed on Windows, Ubuntu and macOS, with Python 3.11 and 3.14, using the fake model.
+
+**Not tested yet:** real models (Anthropic and OpenAI), the judge with a real model, the Docker build, pgvector, real Langfuse and deployment.
